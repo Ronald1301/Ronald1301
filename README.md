@@ -1,7 +1,7 @@
 <h1 align="center">Ronald Provance Valladares</h1>
 
 <p align="center">
-  <b>Desarrollador Frontend y Full Stack</b><br>
+  <b>Desarrollador Frontend con experiencia Full Stack</b><br>
   React · Next.js · TypeScript · Tailwind CSS
 </p>
 
@@ -24,9 +24,9 @@
 
 - **Frontend.** Interfaces web con React, Next.js, TypeScript y Tailwind CSS, consumo de APIs REST y flujos de autenticación. Desarrollo móvil con React Native y Expo.
 - **Odoo.** Tres años de experiencia en Odoo y su entorno: módulos a medida y migración de Odoo 13 a 19 para la empresa pdl999+.
-- **Backend y arquitectura.** APIs con FastAPI y Python, arquitectura limpia, microservicios y sistemas distribuidos, con bases de datos SQL.
-- **Videojuegos.** Videojuego de cartas 2D desarrollado con Unity y C#.
-- **Datos e inteligencia artificial.** Tesis de segmentación de clientes con clustering, en producción para una empresa, integrada en un ERP y un SaaS.
+- **Backend y arquitectura.** APIs con FastAPI y Python, arquitectura limpia y microservicios, con bases de datos SQL.
+- **Videojuegos y compiladores.** Videojuego de cartas 2D con Unity y C#, con un compilador propio para declarar cartas y efectos, y colaboración en un compilador de HULK escrito en Rust.
+- **Datos.** Tesis de segmentación de clientes con clustering, en producción para una empresa, integrada en un ERP y un SaaS.
 
 ---
 
@@ -44,11 +44,11 @@
 | ERP y aplicaciones | Odoo (Python y XML), Flet |
 | Bases de datos | PostgreSQL, MySQL, SQLite, SQL avanzado y optimización, modelado relacional y normalización |
 | Arquitectura e ingeniería de software | Arquitectura limpia, microservicios, patrones de diseño (SOLID), UML, metodologías ágiles, testing (unitarias, integración y E2E), CI/CD, revisión de código |
-| Algoritmos y datos | Estructuras de datos, teoría de grafos, programación dinámica, algoritmos voraces, divide y vencerás, análisis de complejidad |
-| Sistemas y redes | Sistemas distribuidos, Docker Compose, TCP/IP, HTTP, DNS, programación con sockets, seguridad de redes |
-| Datos e IA | Regresión y estadística, clustering, NLP, recuperación de información, RAG, búsqueda en juegos |
+| Algoritmos y datos | Estructuras de datos, teoría de grafos, programación dinámica, algoritmos voraces, divide y vencerás, análisis de complejidad, análisis de datos con Pandas, NumPy y scikit-learn |
+| Redes | TCP/IP, HTTP, DNS, programación con sockets, seguridad de redes |
 | Videojuegos | Unity, C# |
-| Herramientas | Git, GitHub, Docker, Linux |
+| Herramientas | Git, GitHub, Docker, Docker Compose, Linux |
+| Conocimientos académicos | Sistemas distribuidos, aprendizaje automático, inteligencia artificial (regresión, clustering, NLP, recuperación de información, RAG, búsqueda en juegos) |
 
 ---
 
@@ -58,11 +58,13 @@
 |---|---|---|
 | Sistema de segmentación de clientes (tesis) | Producto en producción para una empresa, integrado en un ERP y un SaaS. Clustering con K-Means y validación con Silhouette, Davies–Bouldin y Calinski–Harabasz. | Python, scikit-learn, Pandas |
 | Soluciones Odoo para pdl999+ | Módulos personalizados de activos fijos, áreas organizativas, transferencias y contratos, y migración de Odoo 13 a Odoo 19. | Odoo, Python, XML |
-| K-Pop Agencies Website | Aplicación web multiusuario desarrollada en un equipo de cuatro personas, finalizada y funcional. Frontend, inicio de sesión e integración con API y base de datos. | React, TypeScript, HTML, CSS |
-| [Distributed Object Storage](https://github.com/Ronald1301/Distributed-object-storage) | Almacén de objetos estilo S3 distribuido entre varios nodos, con replicación, verificación de integridad SHA-256, detección de fallos y reparación automática. | Python, FastAPI, PostgreSQL, Docker Compose |
-| [SRI Tourism](https://github.com/Ronald1301/Project-SRI-Tourism) | Sistema de recuperación de información turística sobre Cuba: arquitectura híbrida con LSI, expansión de consultas, RAG, evaluación offline y frontend en Flet. | Python, Flet, Docker |
+| K-Pop Agencies Website | Aplicación web multiusuario desarrollada en colaboración con un equipo de cuatro personas, finalizada y funcional. Frontend, inicio de sesión e integración con API y base de datos. | React, TypeScript, HTML, CSS |
 | Remittance Manager | Aplicación de escritorio para la gestión administrativa y financiera de remesas. Primer proyecto para un cliente. | Flet, FastAPI, SQLite |
-| [Gwent 2D](https://github.com/Ronald1301/Gwent-2D-RPV) | Videojuego de cartas 2D inspirado en Gwent. El repositorio incluye el proyecto de Unity, un ejecutable y la documentación. | Unity, C# |
+| [SRI Tourism](https://github.com/Ronald1301/Project-SRI-Tourism) | Sistema de recuperación de información turística sobre Cuba: arquitectura híbrida con LSI, expansión de consultas, RAG, evaluación offline y frontend en Flet. | Python, Flet, Docker |
+| [Gwent Pro 2D](https://github.com/Ronald1301/Gwent-2D-RPV) | Videojuego de cartas 2D con un compilador propio (lexer, parser y AST) para un lenguaje de declaración de cartas y efectos. Incluye ejecutable y documentación. | Unity, C# |
+| [HULK Compiler](https://github.com/agustin030902/Hulk-Compiler) | Compilador del lenguaje HULK en colaboración con un compañero: lexer, parser LR(1), análisis semántico y generación de LLVM IR hasta un ejecutable nativo. | Rust, LLVM |
+| [Distributed Object Storage](https://github.com/Ronald1301/Distributed-object-storage) | Proyecto académico. Almacén de objetos estilo S3 distribuido entre varios nodos, con replicación, verificación de integridad SHA-256, detección de fallos y reparación automática. | Python, FastAPI, PostgreSQL, Docker Compose |
+| [Lymphoma Machine Learning](https://github.com/Ronald1301/Lymphoma-Machine-Learning) | Proyecto académico en desarrollo. Segmentación 3D de lesiones de linfoma en imágenes FDG-PET/CT, con evaluación por vóxel, lesión y paciente. | Python |
 
 Los proyectos sin enlace corresponden a repositorios privados o de terceros.
 
@@ -73,12 +75,13 @@ Los proyectos sin enlace corresponden a repositorios privados o de terceros.
 
 - [OptSegAI](https://github.com/Ronald1301/OptSegAI-Content-Segmentation): segmentación de contenido con embeddings semánticos, clustering jerárquico y validación por simulación Monte Carlo.
 - [Maritime Channel Simulation](https://github.com/Ronald1301/Maritime-Channel-Sim-Discrete-Events-): simulación de eventos discretos de un canal marítimo con esclusas, análisis Monte Carlo y panel en Flet.
-- [Lymphoma Machine Learning](https://github.com/Ronald1301/Lymphoma-Machine-Learning): segmentación 3D de lesiones de linfoma en FDG-PET/CT (en desarrollo).
 - [Game HEX – IA](https://github.com/Ronald1301/Game-HEX-Project--IA): inteligencia artificial para el juego HEX con algoritmos de búsqueda y simulación.
+- [Optimization Algorithms](https://github.com/Ronald1301/Optimization-algorithms-RPV): análisis teórico y experimental de algoritmos de optimización (gradiente, Newton y un esquema híbrido).
 - [Blockbuster Movies 1977–2019](https://github.com/Ronald1301/Blockbuster-Movies-1977-2019): exploración y análisis de datos de películas.
 - [Captive Portal](https://github.com/Ronald1301/Captive-Portal-Redes) y [Link Chat](https://github.com/Ronald1301/Link-Chat-Redes-): implementación de un portal cautivo y de un sistema de comunicación cliente-servidor.
 - [SMIPS Architecture Simulator](https://github.com/Ronald1301/Proyecto-SMIPS-2024-2025): simulación de la arquitectura de procesadores MIPS.
 - [Blue Game](https://github.com/Ronald1301/Blue-Game-Prolog): juego implementado con programación lógica en Prolog.
+- [University Projects](https://github.com/Ronald1301/University-Projects): proyectos de primer año, un buscador con modelo vectorial (Moogle) y un intérprete de un subconjunto de HULK.
 
 </details>
 
