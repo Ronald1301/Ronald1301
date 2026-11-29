@@ -1,213 +1,98 @@
-<h1 align="center">PRVNC.dev</h1>
+<h1 align="center">Ronald Provance Valladares</h1>
 
 <p align="center">
-<b>Frontend Developer • Backend • AI • Systems</b>
+  <b>Desarrollador Frontend y Full Stack</b><br>
+  React · Next.js · TypeScript · Tailwind CSS
 </p>
 
 <p align="center">
-Estudiante de Ciencias de la Computación, apasionado por construir software, experimentar con algoritmos y entender cómo funcionan los sistemas internamente.
+  Tres años de experiencia desarrollando software: interfaces web modernas, backend en Python y soluciones empresariales en Odoo.<br>
+  Estudiante de Ciencias de la Computación en la Universidad de La Habana, con graduación prevista en 2027.
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Ronald1301&label=Profile%20views&color=0e75b6&style=flat"/>
+  <a href="mailto:rpro0994@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-rpro0994%40gmail.com-0F766E?style=flat-square&logo=gmail&logoColor=white"></a>
+  <!-- LinkedIn: descomenta y pon tu usuario
+  <a href="https://www.linkedin.com/in/TU-USUARIO"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-TU--USUARIO-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  -->
+  <img alt="La Habana, Cuba" src="https://img.shields.io/badge/La%20Habana-Cuba-475569?style=flat-square">
 </p>
+
+---
+
+## Perfil
+
+- **Frontend.** Interfaces web con React, Next.js, TypeScript y Tailwind CSS, consumo de APIs REST y flujos de autenticación. Desarrollo móvil con React Native y Expo.
+- **Odoo.** Tres años de experiencia en Odoo y su entorno: módulos a medida y migración de Odoo 13 a 19 para la empresa pdl999+.
+- **Backend y arquitectura.** APIs con FastAPI y Python, arquitectura limpia, microservicios y sistemas distribuidos, con bases de datos SQL.
+- **Videojuegos.** Videojuego de cartas 2D desarrollado con Unity y C#.
+- **Datos e inteligencia artificial.** Tesis de segmentación de clientes con clustering, en producción para una empresa, integrada en un ERP y un SaaS.
+
+---
+
+## Tecnologías
+
+<p align="center">
+  <img alt="Tecnologías" src="https://skillicons.dev/icons?i=ts,js,py,cs,rust,html,css,react,nextjs,tailwind,fastapi,nodejs,unity,git,docker,postgres&perline=16">
+</p>
+
+| Área | Tecnologías y conocimientos |
+|---|---|
+| Lenguajes principales | TypeScript, JavaScript, Python, C#, Rust, HTML, CSS, SQL |
+| Frontend y móvil | React, Next.js, Tailwind CSS, React Native con Expo (Expo Go) |
+| Backend y APIs | FastAPI, Python, Node.js, diseño de APIs REST con OpenAPI |
+| ERP y aplicaciones | Odoo (Python y XML), Flet |
+| Bases de datos | PostgreSQL, MySQL, SQLite, SQL avanzado y optimización, modelado relacional y normalización |
+| Arquitectura e ingeniería de software | Arquitectura limpia, microservicios, patrones de diseño (SOLID), UML, metodologías ágiles, testing (unitarias, integración y E2E), CI/CD, revisión de código |
+| Algoritmos y datos | Estructuras de datos, teoría de grafos, programación dinámica, algoritmos voraces, divide y vencerás, análisis de complejidad |
+| Sistemas y redes | Sistemas distribuidos, Docker Compose, TCP/IP, HTTP, DNS, programación con sockets, seguridad de redes |
+| Datos e IA | Regresión y estadística, clustering, NLP, recuperación de información, RAG, búsqueda en juegos |
+| Videojuegos | Unity, C# |
+| Herramientas | Git, GitHub, Docker, Linux |
+
+---
+
+## Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| Sistema de segmentación de clientes (tesis) | Producto en producción para una empresa, integrado en un ERP y un SaaS. Clustering con K-Means y validación con Silhouette, Davies–Bouldin y Calinski–Harabasz. | Python, scikit-learn, Pandas |
+| Soluciones Odoo para pdl999+ | Módulos personalizados de activos fijos, áreas organizativas, transferencias y contratos, y migración de Odoo 13 a Odoo 19. | Odoo, Python, XML |
+| K-Pop Agencies Website | Aplicación web multiusuario desarrollada en un equipo de cuatro personas, finalizada y funcional. Frontend, inicio de sesión e integración con API y base de datos. | React, TypeScript, HTML, CSS |
+| [Distributed Object Storage](https://github.com/Ronald1301/Distributed-object-storage) | Almacén de objetos estilo S3 distribuido entre varios nodos, con replicación, verificación de integridad SHA-256, detección de fallos y reparación automática. | Python, FastAPI, PostgreSQL, Docker Compose |
+| [SRI Tourism](https://github.com/Ronald1301/Project-SRI-Tourism) | Sistema de recuperación de información turística sobre Cuba: arquitectura híbrida con LSI, expansión de consultas, RAG, evaluación offline y frontend en Flet. | Python, Flet, Docker |
+| Remittance Manager | Aplicación de escritorio para la gestión administrativa y financiera de remesas. Primer proyecto para un cliente. | Flet, FastAPI, SQLite |
+| [Gwent 2D](https://github.com/Ronald1301/Gwent-2D-RPV) | Videojuego de cartas 2D inspirado en Gwent. El repositorio incluye el proyecto de Unity, un ejecutable y la documentación. | Unity, C# |
+
+Los proyectos sin enlace corresponden a repositorios privados o de terceros.
+
+<details>
+<summary><b>Más proyectos</b></summary>
 
 <br>
 
----
+- [OptSegAI](https://github.com/Ronald1301/OptSegAI-Content-Segmentation): segmentación de contenido con embeddings semánticos, clustering jerárquico y validación por simulación Monte Carlo.
+- [Maritime Channel Simulation](https://github.com/Ronald1301/Maritime-Channel-Sim-Discrete-Events-): simulación de eventos discretos de un canal marítimo con esclusas, análisis Monte Carlo y panel en Flet.
+- [Lymphoma Machine Learning](https://github.com/Ronald1301/Lymphoma-Machine-Learning): segmentación 3D de lesiones de linfoma en FDG-PET/CT (en desarrollo).
+- [Game HEX – IA](https://github.com/Ronald1301/Game-HEX-Project--IA): inteligencia artificial para el juego HEX con algoritmos de búsqueda y simulación.
+- [Blockbuster Movies 1977–2019](https://github.com/Ronald1301/Blockbuster-Movies-1977-2019): exploración y análisis de datos de películas.
+- [Captive Portal](https://github.com/Ronald1301/Captive-Portal-Redes) y [Link Chat](https://github.com/Ronald1301/Link-Chat-Redes-): implementación de un portal cautivo y de un sistema de comunicación cliente-servidor.
+- [SMIPS Architecture Simulator](https://github.com/Ronald1301/Proyecto-SMIPS-2024-2025): simulación de la arquitectura de procesadores MIPS.
+- [Blue Game](https://github.com/Ronald1301/Blue-Game-Prolog): juego implementado con programación lógica en Prolog.
 
-# 🚀 Sobre mí
-
-<p align="center">
-
-💻 Desarrollo principalmente **Frontend**  
-⚙️ También trabajo **Backend**  
-🤖 Interesado en **Inteligencia Artificial**  
-🖥️ Experiencia con **Sistemas y arquitectura**  
-🌐 Desarrollo de **aplicaciones web**  
-📊 Trabajo con **análisis de datos**
-
-</p>
+</details>
 
 ---
 
-# 🧰 Tecnologías
+## Formación
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-## Lenguajes
-
-Python • JavaScript • TypeScript • C++ • C • Rust • Prolog • Haskell • Assembly • SQL • XML
+**Licenciatura en Ciencias de la Computación**, Universidad de La Habana (2023 – 2027, cursando 4.º año).
 
 ---
-
-
-## Frameworks y herramientas
-
-Flet • Odoo • Unity • Git • Linux
-
-</td>
-
-<td width="50%" valign="top">
-
-## Backend
-
-NodeJS • Express • Python
-
-Desarrollo de **APIs y lógica de servidor**.
-
----
-
-## Frontend
-
-React • HTML • CSS • JavaScript
-
-Principalmente enfocado en **interfaces web modernas**.
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Analytics
-
-<table align="center">
-<tr>
-<td align="center" style="padding:15px">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ronald1301&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-</td>
-
-<td align="center" style="padding:15px">
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Ronald1301&theme=windows-dark&hide_border=true"/>
-
-</td>
-</tr>
-
-<tr>
-<td align="center" style="padding:15px">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ronald1301&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</td>
-
-<td align="center" style="padding:15px">
-
-<img height="165" src="https://github-readme-activity-graph.vercel.app/graph?username=Ronald1301&theme=tokyo-night&hide_border=true"/>
-
-</td>
-</tr>
-</table>
-
----
-
-# 📂 Proyectos
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Inteligencia Artificial
-
-**Game HEX – IA**
-
-IA para el juego HEX utilizando algoritmos de búsqueda y simulación.
-
----
-
-### 📊 Ciencia de Datos
-
-**Market Segmentation**
-
-Segmentación de clientes utilizando técnicas de clustering.
-
-**Blockbuster Movies Analysis**
-
-Exploración de datos de películas entre 1977 y 2019.
-
----
-
-### 🌐 Desarrollo Web
-
-**K-Pop Agencies Website**
-
-Proyecto desarrollado en la asignatura **Ingeniería de Software** utilizando HTML, CSS y JavaScript.
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🏢 Aplicaciones
-
-**Remittance Manager**
-
-Aplicación para la gestión de remesas.
-
-**SRI Tourism System**
-
-Aplicación de gestión turística.
-
----
-
-### 🌍 Redes
-
-**Captive Portal**
-
-Implementación de un portal cautivo para redes.
-
-**Network Chat**
-
-Sistema de comunicación cliente-servidor.
-
----
-
-### 🖥️ Sistemas
-
-**SMIPS Architecture Simulator**
-
-Simulación de arquitectura de procesadores MIPS.
-
----
-
-### 🎮 Juegos
-
-**Gwent 2D**
-
-Implementación del juego Gwent.
-
-**Blue Game (Prolog)**
-
-Juego implementado utilizando programación lógica.
-
-</td>
-</tr>
-</table>
----
-
-# 🐍 Contribution Snake
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ronald1301/Ronald1301/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/Ronald1301/Ronald1301/output/github-contribution-grid-snake.svg">
+    <img alt="Actividad de contribuciones" src="https://raw.githubusercontent.com/Ronald1301/Ronald1301/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
-
----
-
-# 📚 Actualmente aprendiendo
-
-* Arquitectura de software
-* Inteligencia Artificial
-* Optimización de algoritmos
-* Backend avanzado
-* Frontend moderno
-
----
-
-⭐ Siempre explorando nuevas formas de construir software.
