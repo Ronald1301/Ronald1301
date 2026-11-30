@@ -58,7 +58,7 @@
 |---|---|---|
 | Sistema de segmentación de clientes (tesis) | Producto en producción para una empresa, integrado en un ERP y un SaaS. Clustering con K-Means y validación con Silhouette, Davies–Bouldin y Calinski–Harabasz. | Python, scikit-learn, Pandas |
 | Soluciones Odoo para pdl999+ | Módulos personalizados de activos fijos, áreas organizativas, transferencias y contratos, y migración de Odoo 13 a Odoo 19. | Odoo, Python, XML |
-| K-Pop Agencies Website | Aplicación web multiusuario desarrollada en colaboración con un equipo de cuatro personas, finalizada y funcional. Frontend, inicio de sesión e integración con API y base de datos. | React, TypeScript, HTML, CSS |
+| [K-Pop Groups Manager](https://github.com/Amarantomc/K-Pop-Groups-Manager) | Proyecto académico en equipo (Bases de Datos II e Ingeniería de Software), finalizado y funcional. Sistema multiusuario para gestionar agencias, aprendices, artistas y grupos, con control de actividades y conflictos de horario, contratos, ingresos, reportes en PDF y roles con permisos. Mi parte: frontend, inicio de sesión e integración con la API y la base de datos. | React, TypeScript, Node.js, Prisma |
 | Remittance Manager | Aplicación de escritorio para la gestión administrativa y financiera de remesas. Primer proyecto para un cliente. | Flet, FastAPI, SQLite |
 | [SRI Tourism](https://github.com/Ronald1301/Project-SRI-Tourism) | Sistema de recuperación de información turística sobre Cuba: arquitectura híbrida con LSI, expansión de consultas, RAG, evaluación offline y frontend en Flet. | Python, Flet, Docker |
 | [Gwent Pro 2D](https://github.com/Ronald1301/Gwent-2D-RPV) | Videojuego de cartas 2D con un compilador propio (lexer, parser y AST) para un lenguaje de declaración de cartas y efectos. Incluye ejecutable y documentación. | Unity, C# |
@@ -66,7 +66,7 @@
 | [Distributed Object Storage](https://github.com/Ronald1301/Distributed-object-storage) | Proyecto académico. Almacén de objetos estilo S3 distribuido entre varios nodos, con replicación, verificación de integridad SHA-256, detección de fallos y reparación automática. | Python, FastAPI, PostgreSQL, Docker Compose |
 | [Lymphoma Machine Learning](https://github.com/Ronald1301/Lymphoma-Machine-Learning) | Proyecto académico en desarrollo. Segmentación 3D de lesiones de linfoma en imágenes FDG-PET/CT, con evaluación por vóxel, lesión y paciente. | Python |
 
-Los proyectos sin enlace corresponden a repositorios privados o de terceros.
+Los proyectos sin enlace corresponden a repositorios privados.
 
 <details>
 <summary><b>Más proyectos</b></summary>
